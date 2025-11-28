@@ -6,7 +6,7 @@ spring:
     password: jinsoo07
 
 mybatis:
-  mapper-locations: classpath:mapper/**/*.xml
+  mapper-locations: classpath*:mapper/**/*.xml
   type-aliases-package: kr.sort.dto
   configuration:
     map-underscore-to-camel-case: true
